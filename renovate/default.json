@@ -7,7 +7,7 @@
     "helpers:pinGitHubActionDigestsToSemver"
   ],
   "schedule": [
-    "on monday"
+    "on sunday and monday"
   ],
   "timezone": "Europe/London",
   "pre-commit": {
